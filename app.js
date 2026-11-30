@@ -42,8 +42,6 @@ document.addEventListener('DOMContentLoaded', () => {
   // Movable Floating Request Demo Widget
   setupDraggableDemoWidget();
 
-  // Safari HR One Interactive Module Explorer
-  setupHrmExplorer();
 });
 
 /* -------------------------------------------------------------
@@ -1359,78 +1357,4 @@ function setupDraggableDemoWidget() {
       }
     });
   }
-}
-
-/* -------------------------------------------------------------
- * 12. Safari HR One Interactive Module Explorer
- * ----------------------------------------------------------- */
-function setupHrmExplorer() {
-  const explorer = document.getElementById('hrm-module-explorer');
-  const toggleBtn = document.getElementById('toggle-hrm-matrix-btn');
-  const openFromCardBtn = document.getElementById('open-hrm-explorer-btn');
-  const closeBtn = document.getElementById('close-hrm-matrix-btn');
-  const chevron = document.getElementById('hrm-matrix-chevron');
-  const tabBtns = document.querySelectorAll('.hrm-tab-btn');
-  const cols = document.querySelectorAll('[data-hrm-col]');
-
-  if (!explorer) return;
-
-  function setExpanded(expanded) {
-    explorer.classList.toggle('hidden', !expanded);
-    if (toggleBtn) toggleBtn.setAttribute('aria-expanded', expanded ? 'true' : 'false');
-    if (chevron) chevron.style.transform = expanded ? 'rotate(180deg)' : 'rotate(0deg)';
-    if (expanded && window.lucide) {
-      lucide.createIcons();
-    }
-  }
-
-  if (toggleBtn) {
-    toggleBtn.addEventListener('click', () => {
-      const isHidden = explorer.classList.contains('hidden');
-      setExpanded(isHidden);
-      if (isHidden) {
-        explorer.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
-      }
-    });
-  }
-
-  if (openFromCardBtn) {
-    openFromCardBtn.addEventListener('click', () => {
-      setExpanded(true);
-      setTimeout(() => {
-        explorer.scrollIntoView({ behavior: 'smooth', block: 'center' });
-      }, 60);
-    });
-  }
-
-  if (closeBtn) {
-    closeBtn.addEventListener('click', () => {
-      setExpanded(false);
-    });
-  }
-
-  tabBtns.forEach(btn => {
-    btn.addEventListener('click', () => {
-      const target = btn.getAttribute('data-hrm-tab');
-      tabBtns.forEach(b => {
-        const active = b === btn;
-        b.setAttribute('aria-selected', active ? 'true' : 'false');
-        b.className = active
-          ? 'hrm-tab-btn px-3.5 py-2.5 rounded-t-xl text-xs font-bold border border-b-0 border-slate-200 bg-white text-safari transition min-h-[44px]'
-          : 'hrm-tab-btn px-3.5 py-2.5 rounded-t-xl text-xs font-semibold text-slate-600 hover:text-slate-900 transition min-h-[44px]';
-      });
-
-      cols.forEach(col => {
-        const colType = col.getAttribute('data-hrm-col');
-        if (target === 'all' || colType === target) {
-          col.classList.remove('hidden');
-          col.classList.toggle('lg:col-span-4', target !== 'all');
-          col.classList.toggle('sm:col-span-2', target !== 'all');
-        } else {
-          col.classList.add('hidden');
-          col.classList.remove('lg:col-span-4', 'sm:col-span-2');
-        }
-      });
-    });
-  });
 }
