@@ -529,7 +529,7 @@ function setupUsaliExplorer() {
 
       row.innerHTML = `
         <div class="flex items-center gap-3">
-          <span class="text-safari font-bold">${item.code}</span>
+          <span class="text-[#b8c928] font-bold">${item.code}</span>
           <span class="text-slate-200">${item.name}</span>
         </div>
         <div class="flex items-center gap-3">

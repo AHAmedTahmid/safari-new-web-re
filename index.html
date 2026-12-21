@@ -9,15 +9,14 @@
   <!-- Google Fonts: Plus Jakarta Sans & JetBrains Mono -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" />
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" media="print" onload="this.media='all'" />
-  <noscript><link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" /></noscript>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=optional" rel="stylesheet" media="print" onload="this.media='all'" />
+  <noscript><link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=optional" rel="stylesheet" /></noscript>
 
   <!-- Favicon -->
   <link rel="icon" type="image/png" href="assets/favicon.png?v=2.1.2" />
 
   <!-- Compiled & Minified CSS (Tailwind + Custom Styles) -->
-  <link rel="stylesheet" href="tailwind.min.css?v=2.2.0" />
+  <link rel="stylesheet" href="tailwind.min.css?v=2.2.2" />
   <!-- Lucide Icons (Deferred) -->
   <script defer src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js"></script>
 </head>
@@ -29,7 +28,7 @@
       
       <!-- Brand Logo -->
       <a href="index.html" class="flex items-center gap-3 group shrink-0" title="Safari Integrated Business Solutions">
-        <img src="assets/logo-mark-96.png?v=2.2.0" width="40" height="40" alt="Safari Integrated Business Solutions Logo" class="w-10 h-10 object-contain group-hover:scale-105 transition-transform shrink-0" />
+        <img src="assets/logo-mark-80.webp?v=2.2.2" width="40" height="40" alt="Safari Integrated Business Solutions Logo" class="w-10 h-10 object-contain group-hover:scale-105 transition-transform shrink-0" />
         <div class="leading-none whitespace-nowrap">
           <span class="text-lg font-black tracking-tight text-slate-900 block group-hover:text-safari transition">SAFARI</span>
           <span class="text-[8.5px] tracking-wider uppercase text-safari font-bold block mt-0.5">INTEGRATED BUSINESS SOLUTIONS</span>
@@ -42,7 +41,7 @@
         <a href="#suite" class="px-2.5 py-1.5 rounded-lg hover:text-slate-900 hover:bg-slate-100/70 transition whitespace-nowrap">Product Suite</a>
         <a href="#usali" class="px-2.5 py-1.5 rounded-lg hover:text-slate-900 hover:bg-slate-100/70 transition inline-flex items-center gap-1.5 whitespace-nowrap">
           <span class="whitespace-nowrap">USALI Standard</span>
-          <span class="text-[9px] bg-safari/10 text-safari px-1.5 py-0.5 rounded-full font-bold border border-safari/20 whitespace-nowrap">CA Verified</span>
+          <span class="text-[9px] bg-safari-100 text-safari-800 px-1.5 py-0.5 rounded-full font-bold border border-safari/20 whitespace-nowrap">CA Verified</span>
         </a>
         <a href="#roi" class="px-2.5 py-1.5 rounded-lg hover:text-slate-900 hover:bg-slate-100/70 transition whitespace-nowrap">ROI Calculator</a>
         <a href="#comparison" class="px-2.5 py-1.5 rounded-lg hover:text-slate-900 hover:bg-slate-100/70 transition whitespace-nowrap">Comparison</a>
@@ -74,7 +73,7 @@
       <div>
         <div class="flex items-center justify-between pb-6 border-b border-slate-200">
           <div class="flex items-center gap-2.5">
-            <img src="assets/logo-mark-96.png?v=2.2.0" width="32" height="32" alt="Safari Logo" class="w-8 h-8 object-contain shrink-0" />
+            <img src="assets/logo-mark-80.webp?v=2.2.2" width="32" height="32" alt="Safari Logo" class="w-8 h-8 object-contain shrink-0" />
             <span class="font-extrabold text-slate-900">SAFARI</span>
           </div>
           <button id="mobile-menu-close" type="button" class="p-2 rounded-lg text-slate-400 hover:text-slate-700 hover:bg-slate-100 transition" aria-label="Close menu">
@@ -267,7 +266,7 @@
               <span>Sub-Second Protocol</span>
             </div>
             <div id="sim-event-feed" class="space-y-2 mt-3 min-h-[140px] flex flex-col justify-center">
-              <div class="p-3 text-center text-xs text-slate-500 font-mono">
+              <div class="p-3 text-center text-xs text-slate-300 font-mono">
                 Click <strong>"Run Live Transaction Simulation"</strong> to trace an order through POS → PMS → USALI ERP.
               </div>
             </div>
@@ -284,22 +283,22 @@
       <div class="p-4 rounded-xl hover:bg-slate-50 transition">
         <div class="text-3xl lg:text-5xl font-extrabold text-slate-900 font-mono tracking-tight">99.99%</div>
         <div class="text-xs text-slate-500 uppercase tracking-wider font-bold mt-2">Operational Uptime</div>
-        <p class="text-[11px] text-slate-400 mt-1">High-availability failover cluster</p>
+        <p class="text-[11px] text-slate-600 mt-1">High-availability failover cluster</p>
       </div>
       <div class="p-4 rounded-xl hover:bg-slate-50 transition">
         <div class="text-3xl lg:text-5xl font-extrabold text-safari font-mono tracking-tight">&lt; 1.2s</div>
         <div class="text-xs text-slate-500 uppercase tracking-wider font-bold mt-2">Checkout Latency</div>
-        <p class="text-[11px] text-slate-400 mt-1">Eliminates front desk queues</p>
+        <p class="text-[11px] text-slate-600 mt-1">Eliminates front desk queues</p>
       </div>
       <div class="p-4 rounded-xl hover:bg-slate-50 transition">
         <div class="text-3xl lg:text-5xl font-extrabold text-slate-900 font-mono tracking-tight">100%</div>
         <div class="text-xs text-slate-500 uppercase tracking-wider font-bold mt-2">USALI Audit Readiness</div>
-        <p class="text-[11px] text-slate-400 mt-1">Certified by Chartered Accountants</p>
+        <p class="text-[11px] text-slate-600 mt-1">Certified by Chartered Accountants</p>
       </div>
       <div class="p-4 rounded-xl hover:bg-slate-50 transition">
         <div class="text-3xl lg:text-5xl font-extrabold text-safari font-mono tracking-tight">8 Days</div>
         <div class="text-xs text-slate-500 uppercase tracking-wider font-bold mt-2">Deployment SLA</div>
-        <p class="text-[11px] text-slate-400 mt-1">Zero operational business downtime</p>
+        <p class="text-[11px] text-slate-600 mt-1">Zero operational business downtime</p>
       </div>
     </div>
   </section>
@@ -752,11 +751,11 @@
             <div class="flex items-center justify-between font-sans">
               <div>
                 <span id="usali-sch-num" class="text-[10px] text-safari-100 font-bold uppercase tracking-wider block">Summary Matrix</span>
-                <h4 id="usali-sch-title" class="text-sm font-bold text-white">Summary Operating Statement</h4>
+                <h3 id="usali-sch-title" class="text-sm font-bold text-white">Summary Operating Statement</h3>
               </div>
               <span class="px-2 py-0.5 rounded text-[10px] font-bold bg-safari/30 text-safari-100 border border-safari/50">AUDIT READY</span>
             </div>
-            <p id="usali-sch-desc" class="text-[11px] text-slate-400 font-sans mt-1">
+            <p id="usali-sch-desc" class="text-[11px] text-slate-300 font-sans mt-1">
               Unified macro P&L rolling up all departmental operating revenues, departmental expenses, undistributed expenses, and GOP.
             </p>
           </div>
@@ -881,26 +880,26 @@
               <span id="calc-annual-savings" class="text-3xl sm:text-4xl font-extrabold text-safari-100 font-mono">$64,500</span>
               <span class="text-xs text-green-400 font-medium">/ year</span>
             </div>
-            <p class="text-[11px] text-slate-400 mt-1">Saved across eliminated paperwork, inventory waste, and audit reconciliation.</p>
+            <p class="text-[11px] text-slate-600 mt-1">Saved across eliminated paperwork, inventory waste, and audit reconciliation.</p>
           </div>
 
           <!-- Secondary Grid -->
           <div class="grid grid-cols-2 gap-3">
             <div class="p-3 rounded-lg bg-slate-800/60 border border-slate-700/60">
-              <span class="text-[11px] text-slate-400 block">Night Audit Time Saved</span>
+              <span class="text-[11px] text-slate-300 block">Night Audit Time Saved</span>
               <p id="calc-hours-saved" class="text-lg font-bold text-white font-mono mt-0.5">130 hrs</p>
-              <span class="text-[10px] text-slate-500">Every single month</span>
+              <span class="text-[10px] text-slate-300">Every single month</span>
             </div>
 
             <div class="p-3 rounded-lg bg-slate-800/60 border border-slate-700/60">
-              <span class="text-[11px] text-slate-400 block">Leakage Prevented</span>
+              <span class="text-[11px] text-slate-300 block">Leakage Prevented</span>
               <p id="calc-leakage-prevented" class="text-lg font-bold text-green-400 font-mono mt-0.5">$4,850</p>
-              <span class="text-[10px] text-slate-500">Unposted orders & errors</span>
+              <span class="text-[10px] text-slate-300">Unposted orders & errors</span>
             </div>
           </div>
 
           <div class="pt-2 flex items-center justify-between border-t border-slate-800 text-xs">
-            <span class="text-slate-400">Software Investment Payback:</span>
+            <span class="text-slate-300">Software Investment Payback:</span>
             <span id="calc-roi-multiple" class="font-extrabold text-safari-100 font-mono text-sm bg-safari/20 px-2 py-0.5 rounded border border-safari/30">7.2x ROI</span>
           </div>
 
@@ -1236,7 +1235,7 @@
         <div class="pt-4 flex items-center gap-4 text-xs text-slate-300">
           <div class="flex -space-x-2">
             <div class="w-8 h-8 rounded-full bg-slate-700 border-2 border-safari-900 flex items-center justify-center font-bold text-[10px]">GM</div>
-            <div class="w-8 h-8 rounded-full bg-safari border-2 border-safari-900 flex items-center justify-center font-bold text-[10px]">CA</div>
+            <div class="w-8 h-8 rounded-full bg-safari-700 text-white border-2 border-safari-900 flex items-center justify-center font-bold text-[10px]">CA</div>
             <div class="w-8 h-8 rounded-full bg-slate-800 border-2 border-safari-900 flex items-center justify-center font-bold text-[10px]">FB</div>
           </div>
           <span>Used across 200+ properties globally</span>
@@ -1335,7 +1334,7 @@
       <div class="space-y-4">
         <div class="flex items-center gap-3 text-white font-bold text-lg">
           <div class="w-9 h-9 rounded-xl bg-white p-1 flex items-center justify-center shadow-sm shrink-0">
-            <img src="assets/logo-mark-96.png?v=2.2.0" width="36" height="36" alt="Safari Integrated Business Solutions Logo" class="w-full h-full object-contain" />
+            <img src="assets/logo-mark-80.webp?v=2.2.2" width="36" height="36" alt="Safari Integrated Business Solutions Logo" class="w-full h-full object-contain" />
           </div>
           <span>Safari Integrated Business Solutions</span>
         </div>
@@ -1403,13 +1402,13 @@
     </div>
 
     <!-- Bottom Copyright -->
-    <div class="max-w-7xl mx-auto px-6 pt-8 border-t border-slate-800 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-500 gap-4">
+    <div class="max-w-7xl mx-auto px-6 pt-8 border-t border-slate-800 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-300 gap-4">
       <p>&copy; 2026 Safari Integrated Business Solutions. All rights reserved.</p>
       <div class="flex items-center gap-6">
-        <a href="about.html" class="hover:text-slate-400 transition font-semibold text-safari-300">About Us</a>
-        <a href="#privacy" class="hover:text-slate-400 transition">Privacy Policy</a>
-        <a href="#terms" class="hover:text-slate-400 transition">Terms of Service</a>
-        <a href="#security" class="hover:text-slate-400 transition">Security Architecture</a>
+        <a href="about.html" class="hover:text-white transition font-semibold text-safari-300">About Us</a>
+        <a href="#privacy" class="hover:text-white transition">Privacy Policy</a>
+        <a href="#terms" class="hover:text-white transition">Terms of Service</a>
+        <a href="#security" class="hover:text-white transition">Security Architecture</a>
       </div>
     </div>
   </footer>
@@ -1852,7 +1851,7 @@
   </aside>
 
   <!-- Core JavaScript Engine -->
-  <script defer src="app.min.js?v=2.2.0"></script>
+  <script defer src="app.min.js?v=2.2.2"></script>
 </body>
 </html>
 
