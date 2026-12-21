@@ -148,7 +148,7 @@ dialog[open] {
 .toast {
   pointer-events: auto;
   animation: toastSlideIn 0.3s cubic-bezier(0.16, 1, 0.3, 1);
-  transition: all 0.2s ease;
+  transition: transform 0.2s ease, opacity 0.2s ease;
 }
 .toast.toast-hiding {
   opacity: 0;
@@ -187,7 +187,7 @@ dialog[open] {
   padding: 8px 6px !important;
   gap: 2px !important;
   cursor: pointer !important;
-  transition: all 0.22s cubic-bezier(0.16, 1, 0.3, 1) !important;
+  transition: transform 0.22s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.22s ease !important;
 }
 
 .safari-contact-dock:hover {
@@ -207,7 +207,7 @@ dialog[open] {
   border: none !important;
   background: transparent !important;
   cursor: pointer !important;
-  transition: all 0.18s ease !important;
+  transition: transform 0.18s ease, opacity 0.18s ease !important;
 }
 
 .dock-layer-btn:hover {
@@ -303,7 +303,7 @@ dialog[open] {
   font-size: 11px !important;
   font-weight: 700 !important;
   cursor: pointer !important;
-  transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1) !important;
+  transition: transform 0.2s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.2s ease !important;
 }
 
 .contact-tab-btn:hover {
@@ -345,7 +345,7 @@ dialog[open] {
 
 /* Hotline station hover card */
 .hotline-station {
-  transition: all 0.18s ease;
+  transition: transform 0.18s ease, opacity 0.18s ease;
 }
 
 .hotline-station:hover {

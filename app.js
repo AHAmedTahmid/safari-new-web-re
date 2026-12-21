@@ -1106,10 +1106,11 @@ function setupSuiteSlider() {
     if (dotsContainer) {
       const dots = dotsContainer.querySelectorAll('[data-slide-index]');
       dots.forEach((dot, i) => {
+        const pill = dot.querySelector('span') || dot;
         if (i === activeIndex) {
-          dot.className = 'h-2.5 rounded-full transition-all duration-300 w-8 bg-safari';
+          pill.className = 'block h-2.5 rounded-full transition-transform duration-300 w-8 bg-safari';
         } else {
-          dot.className = 'h-2.5 rounded-full transition-all duration-300 w-2.5 bg-slate-300 hover:bg-slate-400';
+          pill.className = 'block h-2.5 rounded-full transition-transform duration-300 w-2.5 bg-slate-300 group-hover:bg-slate-500';
         }
       });
     }
